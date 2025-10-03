@@ -1,0 +1,30 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Django migration files
+**/migrations/
+!*/migrations/__init__.py
+
+# SQLite database
+db.sqlite3
+
+# Environment files
+.env
+.env.*
+
+# VS Code
+.vscode/
+
+# macOS system files
+.DS_Store
+
+# Python virtual environments
+venv/
+ENV/
+env/
+.venv/
