@@ -1,9 +1,3 @@
-# Django Developer Assignment
-Hello!! This take-home assignment is designed for us to see how you think as a Django developer.
-We believe 3 hours is a reasonable max time to spend on this. Please don’t stress about finishing everything! it’s totally okay to leave parts incomplete. 
-
-If you have any additional questions or feedback, do not hestitate to email me at bo@solarplaza.com 
-
 ## Part 1: Refactor Buggy View
 See `users/views.py:get_users()`.  
 Identify at least 3 issues.
